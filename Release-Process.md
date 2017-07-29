@@ -5,5 +5,5 @@
 3. Push to github
 4. Create release on github
 5. Build release (`python setup.py sdist bdist_wheel`)
-6. Sign release (`gpg --detach-sign -a dist/axelrod-fortran-<version>.tar.gz`)
+6. Optional - Sign release (`gpg --detach-sign -a dist/axelrod-fortran-<version>.tar.gz`)
 6. Push to pypi (`twine upload dist/axelrod-fortran-<version>.tar.gz axelrod-fortran-<version>.tar.gz.asc`)
