@@ -1,6 +1,6 @@
 # Check list for new release:
 
-1. Bump the version using `bumpversion <major|minor|patch>`
+1. Bump the version (`bumpversion <major|minor|patch>`)
 2. Update CHANGELOG.rst (also include the overall changes diff url).
 3. Push to github
 4. Create release on github
